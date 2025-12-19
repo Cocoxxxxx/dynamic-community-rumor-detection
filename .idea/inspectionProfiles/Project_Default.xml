@@ -1,0 +1,21 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="langchain" />
+          <option value="langchain-community" />
+          <option value="langchain-openai" />
+          <option value="openai" />
+          <option value="sentence-transformers" />
+          <option value="tiktoken" />
+          <option value="streamlit" />
+          <option value="pypdf2" />
+          <option value="python-docx" />
+          <option value="dashscope" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
